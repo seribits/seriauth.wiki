@@ -19,7 +19,7 @@ Archivo a ejecutar `init_database.sql` en el se contienen los parametros de entr
 
 ### 2. Asignar los valores a las variables de configuración.
 
-* Los archivos que se utilizar para agregar la configuración se encuentran dentro del directorio **config**
+Los archivos que se utilizar para agregar la configuración se encuentran dentro del directorio **config**
 
 * default
 * development

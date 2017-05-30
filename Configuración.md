@@ -1,8 +1,8 @@
-# Authservice
-## ¿Qué hace authservice?
+# Seriauth
+## ¿Qué hace seriauth?
     Es el encargado de crear nuevos usuarios y autorizar tokens de autentificación a los usuarios.
 
-## ¿Como comenzar a usar authservice?
+## ¿Como comenzar a usar seriauth?
 
 ### 1. Crear base de datos y usuario en Postgres.
 
